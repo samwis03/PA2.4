@@ -30,4 +30,4 @@ def test_empty_list():
         max_even_squared([])
         assert False, "Expected an exception but none was raised"
     except TypeError as e:
-        assert "no empty list allowed" in str(e)
+        assert "no even numbers found" in str(e)
