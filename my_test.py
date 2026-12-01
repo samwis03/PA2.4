@@ -29,5 +29,5 @@ def test_empty_list():
     try:
         max_even_squared([])
         assert False, "Expected an exception but none was raised"
-    except TypeError as e:
+    except ValueError as e:
         assert "no even numbers found" in str(e)
